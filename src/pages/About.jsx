@@ -1,5 +1,5 @@
 import React from "react";
-import myImg from '../assets/pfp.jpg';
+import myImg from '../assets/pic4.png';
 import { motion } from "framer-motion";
 
 const About = () => {
@@ -16,7 +16,7 @@ const About = () => {
       >
         <img
           src={myImg}
-          alt="Rachelle Pantinople"
+          alt="KentIanDelarosa"
           className="w-94 h-94 object-cover border-7 border-stone-900 rounded-full shadow-lg"
         />
       </motion.div>
@@ -39,8 +39,8 @@ const About = () => {
           className="text-zinc-600 leading-relaxed mb-6"
           style={{ fontFamily: 'satoshi-medium' }}
         >
-          Hi! I'm <span className="font-semibold text-stone-800">Rachelle Pantinople</span>, 
-          an aspiring frontend developer passionate about crafting clean, 
+          Hi! I'm <span className="font-semibold text-stone-800">Kent Ian Dela Rosa</span>, 
+          an aspiring UI/UX Designer passionate about crafting clean, 
           user-friendly, and responsive web applications. I love transforming 
           ideas into functional designs using HTML, CSS, JavaScript, React, 
           and Tailwind CSS. My goal is to create experiences that are not only 

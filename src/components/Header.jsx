@@ -43,7 +43,7 @@ const Header = () => {
             className="text-2xl text-stone-800 hover:text-white transition-colors duration-300"
             style={{ fontFamily: "satoshi-black" }}
           >
-            &lt;Qwerty/&gt;
+           Home
           </Link>
         </div>
 
@@ -137,19 +137,19 @@ const Header = () => {
             {/* Email */}
             <div className="flex items-center gap-3">
               <MdEmail className="text-rose-500" size={20} />
-              <span className="text-zinc-700">pantinoplerachelle16@gmail.com</span>
+              <span className="text-zinc-700">kentiandelarosa@gmail.com</span>
             </div>
           
             {/* Phone */}
             <div className="flex items-center gap-3">
               <MdPhone className="text-rose-500" size={20} />
-              <span className="text-zinc-700">+63 951 490 8319</span>
+              <span className="text-zinc-700">+63 352 652 521</span>
             </div>
           
             {/* Location */}
             <div className="flex items-center gap-3">
               <MdLocationOn className="text-rose-500" size={20} />
-              <span className="text-zinc-700">Rizal, Philippines</span>
+              <span className="text-zinc-700">IloIlo, Philippines</span>
             </div>
           
             {/* Social Links */}
@@ -157,7 +157,7 @@ const Header = () => {
               <h4 className="text-stone-800 mb-3" style={{fontFamily: 'satoshi-bold'}}>Social Media</h4>
               <div className="flex gap-4">
                 <a
-                  href="https://www.facebook.com/rachellep16"
+                  href=""
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white shadow hover:bg-rose-100 transition-colors"
@@ -165,7 +165,7 @@ const Header = () => {
                   <FaFacebookF className="text-rose-500" size={20} />
                 </a>
                 <a
-                  href="https://github.com/rchll-16"
+                  href=""
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white shadow hover:bg-rose-100 transition-colors"
@@ -173,7 +173,7 @@ const Header = () => {
                   <FaGithub className="text-rose-500" size={20} />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/pantinople-rachelle-a-165028246/"
+                  href=""
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white shadow hover:bg-rose-100 transition-colors"
@@ -181,7 +181,7 @@ const Header = () => {
                   <FaLinkedinIn className="text-rose-500" size={20} />
                 </a>
                 <a 
-                  href="https://www.instagram.com/qwrty_rchll/"
+                  href=""
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white shadow hover:bg-rose-100 transition-colors"
@@ -189,7 +189,7 @@ const Header = () => {
                   <FaInstagram className="text-rose-500" size={20} />
                 </a>
                 <a 
-                  href="https://www.tiktok.com/@qwerty_dev  "
+                  href=" "
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-full bg-white shadow hover:bg-rose-100 transition-colors"

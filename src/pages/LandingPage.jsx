@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import profileImg from '../assets/unnamed.jpg'
+import profileImg from '../assets/pic4.png'
 import { TypeAnimation } from 'react-type-animation'
 import { FaLaptopCode } from 'react-icons/fa'
 import { MdStyle } from 'react-icons/md'
@@ -21,7 +21,7 @@ const LandingPage = () => {
           transition={{ duration: 1 }}
         >
           <h1 className="text-3xl sm:text-4xl md:text-5xl text-stone-800 mb-4" style={{fontFamily: 'satoshi-black'}}>
-            Hi, I’m Rachelle Pantinople
+            Hi, Kent Ian Dela Rosa
           </h1>
 
           <p className="text-xl sm:text-2xl md:text-3xl text-stone-800 mb-6" style={{fontFamily: 'satoshi-medium'}}>
@@ -29,7 +29,7 @@ const LandingPage = () => {
             <span className="ml-2 block sm:inline">
               <TypeAnimation
                 sequence={[
-                  'Frontend Developer',
+                  'UI/UX Designer',
                   2000,
                   '',
                   1000,
